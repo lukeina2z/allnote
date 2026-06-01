@@ -1,5 +1,5 @@
 ## Donation
-EASTSIDE FOOTBALL CLUB — http://www.eastsidefc.org  
+EASTSIDE FOOTBALL CLUB — https://www.eastsidefc.org  
 Cause Profile: https://causes.benevity.org/causes/840-911716475  
 
 When making a donation, please include our **Team Name** and **Coach Name** in the notes so the office can route it to the team's bank account.
